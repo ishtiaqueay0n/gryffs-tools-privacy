@@ -1,5 +1,3 @@
-# Gryff's Tools — Privacy Policy
-
 _Last updated: 27 November 2026_
 
 Gryff's Tools ("the app") is an offline toolbox for Android. This policy explains what the app does with your information. The short version: **we collect nothing.** The app has no accounts, no ads, no analytics and no tracking, and it never sends your data to us or to anyone else.
